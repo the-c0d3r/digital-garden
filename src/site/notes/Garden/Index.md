@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/garden/index/","tags":["gardenEntry"],"created":"2026-01-05 21:28","updated":"2026-01-22 16:03","ctime":"2026-02-22T14:12:05.676+08:00","mtime":"2026-04-23T19:42:49.307+08:00","dg-note-properties":{"modified_date":"2026-01-22 16:03","creation_date":"2026-01-05 21:28"}}
+{"dg-publish":true,"permalink":"/garden/index/","tags":["gardenEntry"],"created":"2026-01-05 21:28","updated":"2026-01-22 16:03","ctime":"2026-02-22T14:12:05.676+08:00","mtime":"2026-12-23T15:14:28.960+08:00","dg-note-properties":{"modified_date":"2026-01-22 16:03","creation_date":"2026-01-05 21:28"}}
 ---
 
 
@@ -24,13 +24,7 @@ In general I have notes for like
 ## Projects
 - my own obsidian plugin [[Garden/posts/Linked Note Exporter\|Linked Note Exporter]] 🚀
 - my [dotfiles](https://github.com/the-c0d3r/dot-files) : recently I have been heavily into [[10-Inbox/Nix\|Nix]] to declaratively manage my packages, and dotfiles.
-
-## knowledge-base
-This is where I will be putting notes that might be incomplete, atomic and unpolished. This is mostly for my knowledge base notes, which are purely for reference purposes. 
-
-## posts
-This is where I will be putting longer form posts that are more polished.
-
+- projects I made for [[Garden/posts/Claude Code\|Claude Code]], such as custom skill for memory promotion, docker sandbox kit, and a few personal skills
 
 ## Recently published
 
