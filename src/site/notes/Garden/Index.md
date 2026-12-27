@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/garden/index/","tags":["gardenEntry"],"created":"2026-01-05 21:28","updated":"2026-01-22 16:03","ctime":"2026-02-22T14:12:05.676+08:00","mtime":"2026-12-23T15:14:28.960+08:00","dg-note-properties":{"modified_date":"2026-01-22 16:03","creation_date":"2026-01-05 21:28"}}
+{"dg-publish":true,"permalink":"/garden/index/","tags":["gardenEntry"],"created":"2026-01-05 21:28","updated":"2026-01-22 16:03","ctime":"2026-02-22T14:12:05.676+08:00","mtime":"2026-12-27T19:37:02.437+08:00","dg-note-properties":{"modified_date":"2026-01-22 16:03","creation_date":"2026-01-05 21:28"}}
 ---
 
 
@@ -24,7 +24,13 @@ In general I have notes for like
 ## Projects
 - my own obsidian plugin [[Garden/posts/Linked Note Exporter\|Linked Note Exporter]] 🚀
 - my [dotfiles](https://github.com/the-c0d3r/dot-files) : recently I have been heavily into [[10-Inbox/Nix\|Nix]] to declaratively manage my packages, and dotfiles.
-- projects I made for [[Garden/posts/Claude Code\|Claude Code]], such as custom skill for memory promotion, docker sandbox kit, and a few personal skills
+
+## AI Projects
+- [claude-skill-memory-promotion: Keeps Claude's memory stores (CLAUDE.md, auto-memory, project memory) in sync — no more re-teaching the same thing twice.](https://github.com/the-c0d3r/claude-skill-memory-promotion)
+- [skills: my personal AI skills](https://github.com/the-c0d3r/skills)
+- [claude-sandbox-kit](https://github.com/the-c0d3r/claude-sandbox-kit): docker sandbox kit to carry over your claude settings, memories, etc wherever you go!
+- [obsidian-llm-wiki: Claude Code plugin for an LLM wiki in Obsidian, where every change is reviewed before it reaches your vault.](https://github.com/the-c0d3r/obsidian-llm-wiki)
+- More details about the above projects in [[Garden/posts/Claude Code\|Claude Code]]
 
 ## Recently published
 
