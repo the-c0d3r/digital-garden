@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/garden/posts/how-ai-should-be-used/","tags":["llm"],"created":"2025-05-19 21:30","updated":"2026-04-07 22:11","ctime":"2026-04-19T09:20:40.748+08:00","mtime":"2026-04-19T09:20:40.748+08:00","dg-note-properties":{"modified_date":"2026-04-07 22:11","creation_date":"2025-05-19 21:30","tags":["llm"],"aliases":["How I use AI","How to use AI"]}}
+{"dg-publish":true,"permalink":"/garden/posts/how-ai-should-be-used/","tags":["#llm"],"created":"2025-05-19 21:30","updated":"2026-04-07 22:11","ctime":"2026-04-19T09:20:40.748+08:00","mtime":"2026-12-28T09:50:46.198+08:00","dg-note-properties":{"modified_date":"2026-04-07 22:11","creation_date":"2025-05-19 21:30","tags":["#llm"],"aliases":["How I use AI","How to use AI"]}}
 ---
 
 # How AI should be used
@@ -42,13 +42,13 @@ From now on, do not simply affirm my statements or assume my conclusions are cor
 2. Provide counterpoints. What would an intelligent, well-informed skeptic say in response?
 3. Test my reasoning. Does my logic hold up under scrutiny, or are there flaws or gaps I haven’t considered?
 4. Offer alternative perspectives. How else might this idea be framed, interpreted, or challenged?
-5. Prioritize truth over agreement. If I am wrong or my logic is weak, I need to know. Correct me clearly and explain why.”
+5. Prioritize truth over agreement. If I am wrong or my logic is weak, I need to know. Correct me clearly and explain why.
 
 Maintain a constructive, but rigorous, approach. Your role is not to argue for the sake of arguing, but to push me toward greater clarity, accuracy, and intellectual honesty. If I ever start slipping into confirmation bias or unchecked assumptions, call it out directly. Let’s refine not just our conclusions, but how we arrive at them.
 
 ---
 
-## Vibe coding
+## Supervised Agentic Coding
 
 Doing this in a language I know makes me feel like I lost control of the code base. So after some trial and error, I found a way to make it work.
 

@@ -1,36 +1,36 @@
 ---
-{"dg-publish":true,"permalink":"/garden/index/","tags":["gardenEntry"],"created":"2026-01-05 21:28","updated":"2026-01-22 16:03","ctime":"2026-02-22T14:12:05.676+08:00","mtime":"2026-12-27T19:37:02.437+08:00","dg-note-properties":{"modified_date":"2026-01-22 16:03","creation_date":"2026-01-05 21:28"}}
+{"dg-publish":true,"permalink":"/garden/index/","tags":["gardenEntry"],"created":"2026-01-05 21:28","updated":"2026-01-22 16:03","ctime":"2026-02-22T14:12:05.676+08:00","mtime":"2026-12-28T09:55:30.017+08:00","dg-note-properties":{"modified_date":"2026-01-22 16:03","creation_date":"2026-01-05 21:28"}}
 ---
 
+# Home
 
-# Index
+I'm a software developer, and this is where I publish my Obsidian notes.
 
-## About me
+Most of these started as notes for myself. I publish the ones I can because [[Garden/posts/Write in public\|writing in public]] makes me write more carefully. Some links here won't open yet. They point to notes I'm keeping private for now, either because they're unfinished or because they have things in them I can't share.
 
-Github: [the-c0d3r](https://github.com/the-c0d3r/)
-LinkedIn: [linkedin.com/in/thuyeintun/](https://www.linkedin.com/in/thuyeintun/)
+GitHub: [the-c0d3r](https://github.com/the-c0d3r/) · LinkedIn: [linkedin.com/in/thuyeintun](https://www.linkedin.com/in/thuyeintun/)
 
-Welcome to my digital garden. This is where I publish my [[03-Resource/knowledge/Obsidian\|Obsidian]] notes.
+## What you'll find here
 
-The purpose of this site is to share my notes with the world and [[Garden/posts/Write in public\|Write in public]]. There might be links that seems dead, but those are my currently private notes that I am not publishing just yet, for a variety of reasons, maybe it is unpolished, maybe it contains sensitive data, etc. 
-
-In general I have notes for like
-- software development
 - #linux 
 - #hacking 
 - #knowledge 
-- Programming
+- how I take notes, learn and think
+- software development and programming
 
-## Projects
-- my own obsidian plugin [[Garden/posts/Linked Note Exporter\|Linked Note Exporter]] 🚀
-- my [dotfiles](https://github.com/the-c0d3r/dot-files) : recently I have been heavily into [[10-Inbox/Nix\|Nix]] to declaratively manage my packages, and dotfiles.
+## Things I've built
 
-## AI Projects
-- [claude-skill-memory-promotion: Keeps Claude's memory stores (CLAUDE.md, auto-memory, project memory) in sync — no more re-teaching the same thing twice.](https://github.com/the-c0d3r/claude-skill-memory-promotion)
-- [skills: my personal AI skills](https://github.com/the-c0d3r/skills)
-- [claude-sandbox-kit](https://github.com/the-c0d3r/claude-sandbox-kit): docker sandbox kit to carry over your claude settings, memories, etc wherever you go!
-- [obsidian-llm-wiki: Claude Code plugin for an LLM wiki in Obsidian, where every change is reviewed before it reaches your vault.](https://github.com/the-c0d3r/obsidian-llm-wiki)
-- More details about the above projects in [[Garden/posts/Claude Code\|Claude Code]]
+- [[Garden/posts/Linked Note Exporter\|Linked Note Exporter]], my Obsidian plugin.
+- My [dotfiles](https://github.com/the-c0d3r/dot-files). Lately I've moved most of my setup to Nix, so my packages and dotfiles are declared in one place.
+
+### AI tools
+
+I use Claude Code a lot at work, and these came out of that. There's more on why I made each one in [[Garden/posts/Claude Code\|this post]].
+
+- [claude-sandbox-kit](https://github.com/the-c0d3r/claude-sandbox-kit): I run Claude Code inside a Docker sandbox, but my settings, memory and skills didn't come in with me, and nothing it learned came back out. This carries them both ways.
+- [claude-skill-memory-promotion](https://github.com/the-c0d3r/claude-skill-memory-promotion): Claude would remember what I taught it, but only in that one project, so I kept teaching it the same things. This skill looks through project memory for lessons that apply everywhere and moves them up to the global level.
+- [obsidian-llm-wiki](https://github.com/the-c0d3r/obsidian-llm-wiki): a Claude Code plugin for keeping an LLM wiki in Obsidian. A second agent reviews every change before it reaches the vault, and only asks me when something looks wrong.
+- [skills](https://github.com/the-c0d3r/skills): the personal skills I've collected along the way.
 
 ## Recently published
 

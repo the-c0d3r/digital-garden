@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/garden/posts/claude-code/","created":"2026-12-17 22:10","updated":"2026-12-23 15:12","ctime":"2026-12-17T22:10:34.935+08:00","mtime":"2026-12-27T19:34:22.173+08:00","dg-note-properties":{"creation_date":"2026-12-17 22:10","modified_date":"2026-12-23 15:12"}}
+{"dg-publish":true,"permalink":"/garden/posts/claude-code/","created":"2026-12-17 22:10","updated":"2026-12-23 15:12","ctime":"2026-12-17T22:10:34.935+08:00","mtime":"2026-12-28T09:49:33.401+08:00","dg-note-properties":{"creation_date":"2026-12-17 22:10","modified_date":"2026-12-23 15:12"}}
 ---
 
 # Claude Code
@@ -10,11 +10,11 @@ I have been using [[10-Inbox/claude\|claude]] a lot lately for work, and I have 
 
 I realised that I have been repeating the same instruction to claude over multiple projects when I work with claude code in various projects, and whenever I instruct them to remember something, they did remember, but only in the project, and most of them are very project specific.
 
-I have identified 4 different hierarchy that claude stores memory.
+I have identified 4 hierarchies that claude stores memory.
 
-1. CLAUDE.md: this is where your general instructions is.
-2. skills: this is loaded on demand when trigger phrases are detected.
-3. memory.md: this is considered global memory, only loaded sometimes
+1. `CLAUDE.md`: this is where your general instructions are.
+2. `memory.md`: this is considered global memory, only loaded sometimes
+3. skills: this is loaded on demand when trigger phrases are detected.
 4. project memory: this is only scoped to each project, so there is no cross project pollination of rules.
 
 The higher it is in the hierarchy, the more it stays in the context and eats token. The lower it goes, the more isolated and scoped it becomes.
