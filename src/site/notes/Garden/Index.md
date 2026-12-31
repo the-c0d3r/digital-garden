@@ -1,8 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/garden/index/","tags":["gardenEntry"],"created":"2026-01-05 21:28","updated":"2026-01-22 16:03","ctime":"2026-02-22T14:12:05.676+08:00","mtime":"2026-12-28T09:55:30.017+08:00","dg-note-properties":{"modified_date":"2026-01-22 16:03","creation_date":"2026-01-05 21:28"}}
+{"dg-publish":true,"permalink":"/garden/index/","tags":["gardenEntry"],"created":"2026-01-05 21:28","updated":"2026-01-22 16:03","ctime":"2026-02-22T14:12:05.676+08:00","mtime":"2026-12-31T09:38:38.644+08:00","dg-note-properties":{"modified_date":"2026-01-22 16:03","creation_date":"2026-01-05 21:28"}}
 ---
 
 # Home
+
+![Index-1.png](/img/user/03-Resource/Attachments/Index-1.png)
 
 I'm a software developer, and this is where I publish my Obsidian notes.
 
