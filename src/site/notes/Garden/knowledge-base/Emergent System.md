@@ -9,4 +9,4 @@ This is a type of system that "emerged" as you use your existing system and it i
 
 This means you can design the system from ground up as perfect as you want but over the course of the usage of the system, you will start making changes and what you have left with is the **Emergent System**.
 
-This is a concept from [[wiki/concepts/Molecular Notes\|Molecular Notes]]. This is also relevant with the [[Garden/knowledge-base/Second System Effect\|Second System Effect]], whereby the second time you build the system, you might have over engineered and lead to bad design, instead of following the emergent system.
+This is a concept from [[03-Resource/knowledge/Molecular Notes\|Molecular Notes]]. This is also relevant with the [[Garden/knowledge-base/Second System Effect\|Second System Effect]], whereby the second time you build the system, you might have over engineered and lead to bad design, instead of following the emergent system.
